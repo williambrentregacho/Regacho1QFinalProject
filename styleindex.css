@@ -1,0 +1,198 @@
+/* === Base Page Styling === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e0f7fa; /* Light seafoam background */
+  color: #003049; /* Deep ocean blue text */
+}
+
+/* === Header Section === */
+header {
+  background-color: #90e0ef;
+}
+
+/* === Header Layout === */
+.header-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  height: 80px;
+}
+
+/* === Nav and Search === */
+.nav-search-wrapper {
+  text-align: center;
+}
+
+.main-nav {
+  margin-bottom: 10px;
+}
+
+.nav-button {
+  display: inline-block;
+  background-color: #00b4d8;
+  color: white;
+  padding: 8px 16px;
+  margin: 0 6px;
+  text-decoration: none;
+  border: none;
+  border-radius: 0;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.nav-button:hover {
+  background-color: #0077b6;
+}
+
+/* === Search Bar === */
+.search-form {
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.search-box {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 0;
+}
+
+.search-button {
+  padding: 6px 12px;
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.search-button:hover {
+  background-color: #0077b6;
+}
+
+
+/* === Main Content Layout === */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+.banner-image {
+  display: block;
+  margin: 0 auto 10px auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.source {
+  font-size: 0.9em;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* === Content Sections === */
+.content-section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.content-section h2 {
+  color: #0096c7;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.content-section p {
+  line-height: 1.6;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* === Images === */
+.section-image {
+  display: block;
+  margin: 0 auto 15px auto;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* === Tables === */
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.stats-table th,
+.stats-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.stats-table th {
+  background-color: #caf0f8;
+  color: #003049;
+}
+
+/* === Lists === */
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* === Action List === */
+.action-list li p {
+  margin: 0;
+}
+
+/* === References === */
+.references-list {
+  font-size: 0.8em;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+/* === Footer Section === */
+footer {
+  background-color: #90e0ef;
+  color: #003049;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+footer nav a {
+  color: #003049;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer nav a:hover {
+  text-decoration: underline;
+}
+
+footer p a {
+  color: #003049;
+  text-decoration: underline;
+}
